@@ -1,0 +1,11 @@
+numpy
+scikit-learn
+joblib
+librosa
+soundfile
+datasets
+deepface
+tf-keras
+opencv-python
+streamlit
+matplotlib
